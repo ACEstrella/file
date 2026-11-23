@@ -1,0 +1,10 @@
+[
+ {"rule":"tsmom","L":180,"k":3.5,"dir":"both","vt":0.4,"filters":{"vol_q":0.8}},
+ {"rule":"tsmom","L":240,"k":3.5,"dir":"both","vt":0.4,"filters":{"vol_q":0.9}},
+ {"rule":"tsmom","L":120,"k":3.5,"dir":"both","vt":0.4,"filters":{"vol_q":0.9}},
+ {"rule":"tsmom","L":180,"k":3.0,"dir":"both","vt":0.4,"filters":{"vol_q":0.9}},
+ {"rule":"tsmom","L":180,"k":3.5,"dir":"both","vt":0.3,"filters":{"vol_q":0.9}},
+ {"rule":"ema","n":200,"k":3.5,"dir":"both","vt":0.4,"filters":{"vol_q":0.8}},
+ {"rule":"donch","N":120,"k":3.5,"dir":"both","vt":0.4,"filters":{"vol_q":0.9}},
+ {"rule":"tsmom","L":180,"k":3.5,"dir":"both","vt":0.4,"filters":{"vol_q":0.9,"fund_max":0.0003}}
+]
