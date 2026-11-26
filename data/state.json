@@ -708,6 +708,96 @@
 "fund_max": 0.0003
 },
 "id": "tsmom_ebd67e"
+},
+{
+"rule": "tsmom",
+"L": 150,
+"k": 3.0,
+"dir": "both",
+"vt": 0.4,
+"filters": {
+"vol_q": 0.9
+},
+"id": "tsmom_be3605"
+},
+{
+"rule": "tsmom",
+"L": 210,
+"k": 3.0,
+"dir": "both",
+"vt": 0.4,
+"filters": {
+"vol_q": 0.9
+},
+"id": "tsmom_14deef"
+},
+{
+"rule": "tsmom",
+"L": 180,
+"k": 2.5,
+"dir": "both",
+"vt": 0.4,
+"filters": {
+"vol_q": 0.9
+},
+"id": "tsmom_c0778f"
+},
+{
+"rule": "tsmom",
+"L": 180,
+"k": 3.0,
+"dir": "both",
+"vt": 0.3,
+"filters": {
+"vol_q": 0.9
+},
+"id": "tsmom_4aa715"
+},
+{
+"rule": "tsmom",
+"L": 180,
+"k": 3.0,
+"dir": "both",
+"vt": 0.4,
+"filters": {
+"vol_q": 0.85
+},
+"id": "tsmom_11691b"
+},
+{
+"rule": "tsmom",
+"L": 180,
+"k": 3.0,
+"dir": "both",
+"vt": 0.4,
+"filters": {
+"vol_q": 0.9,
+"fund_max": 0.0003
+},
+"id": "tsmom_2dae10"
+},
+{
+"rule": "tsmom",
+"L": 180,
+"k": 3.0,
+"dir": "both",
+"vt": 0.4,
+"filters": {
+"vol_q": 0.9,
+"regime": 200
+},
+"id": "tsmom_0470e4"
+},
+{
+"rule": "ema",
+"n": 200,
+"k": 3.0,
+"dir": "both",
+"vt": 0.3,
+"filters": {
+"vol_q": 0.9
+},
+"id": "ema_3b3c3c"
 }
 ],
 "champion": {
@@ -775,10 +865,25 @@
 "at": "2026-11-23 12:24 UTC",
 "mode": "improve",
 "text": "ETH 4시간봉 24개 추가 (okx, 마지막 11-23 08:00 UTC)"
+},
+{
+"at": "2026-11-26 12:25 UTC",
+"mode": "improve",
+"text": "새 후보 전략 8개 추가 (총 94개)"
+},
+{
+"at": "2026-11-26 12:25 UTC",
+"mode": "improve",
+"text": "펀딩비 18건 추가"
+},
+{
+"at": "2026-11-26 12:25 UTC",
+"mode": "improve",
+"text": "ETH 4시간봉 18개 추가 (okx, 마지막 11-26 08:00 UTC)"
 }
 ],
 "last_run": {
-"at": "2026-11-23 12:24 UTC",
+"at": "2026-11-26 12:25 UTC",
 "mode": "improve"
 }
 }
