@@ -1,0 +1,85 @@
+[
+ {
+  "rule": "tsmom",
+  "L": 180,
+  "k": 3.0,
+  "dir": "both",
+  "vt": 0.3,
+  "filters": {
+   "vol_q": 0.85
+  }
+ },
+ {
+  "rule": "tsmom",
+  "L": 180,
+  "k": 3.0,
+  "dir": "both",
+  "vt": 0.3,
+  "filters": {
+   "vol_q": 0.9,
+   "fund_max": 0.0003
+  }
+ },
+ {
+  "rule": "tsmom",
+  "L": 180,
+  "k": 3.5,
+  "dir": "both",
+  "vt": 0.3,
+  "filters": {
+   "vol_q": 0.9,
+   "fund_max": 0.0003
+  }
+ },
+ {
+  "rule": "tsmom",
+  "L": 180,
+  "k": 3.0,
+  "dir": "both",
+  "vt": 0.25,
+  "filters": {
+   "vol_q": 0.9
+  }
+ },
+ {
+  "rule": "tsmom",
+  "L": 180,
+  "k": 3.0,
+  "dir": "long",
+  "vt": 0.3,
+  "filters": {
+   "vol_q": 0.9
+  }
+ },
+ {
+  "rule": "tsmom",
+  "L": 180,
+  "k": 3.0,
+  "dir": "both",
+  "vt": 0.3,
+  "filters": {
+   "vol_q": 0.9,
+   "regime": 400
+  }
+ },
+ {
+  "rule": "ema",
+  "n": 400,
+  "k": 3.0,
+  "dir": "both",
+  "vt": 0.3,
+  "filters": {
+   "vol_q": 0.9
+  }
+ },
+ {
+  "rule": "donch",
+  "N": 180,
+  "k": 3.0,
+  "dir": "both",
+  "vt": 0.3,
+  "filters": {
+   "vol_q": 0.9
+  }
+ }
+]
